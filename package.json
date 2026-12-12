@@ -1,0 +1,42 @@
+{
+  "name": "dsh-local-models",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local model hub: connect on-device / LAN OpenAI-compatible servers (MNN Chat, Edge Gallery, llama.cpp, Ollama), import model zips and run them with the bundled llama.cpp engine.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "local-model",
+    "llama.cpp",
+    "openai-compatible"
+  ],
+  "license": "MIT"
+}
